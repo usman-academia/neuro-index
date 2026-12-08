@@ -1,0 +1,10 @@
+id,hypothesis,supported,evidence
+H1a,E1: LIP's worst-case regret is lower than that of every baseline,supported,LIP 1.056; best baseline PSJF-E 1.062
+H1b,E1: LIP's mean regret is at most 1.03,supported,1.006
+H2,"E4, E5: LIP's regret is at most 1.05 in every scenario",NOT supported,largest 1.223
+H3a,E6: in no scenario is LIP's p99 response time significantly worse than SRPT-B's,supported,0 of 3 significantly worse; p99 ratio 0.710–0.984
+H3b,"E7: in every setting, LIP makes at most 1.5 times as many dispatches per job as SRPT-B",supported,largest ratio 1.11
+H3c,E9: the integer-only index takes under 100 ns per task and changes E[T] by under 1% in every E1 scenario,supported,36 ns; largest change 0.09%
+H4a,E11: removing the error estimate u makes LIP worse when σ > 1,NOT supported,"ratio 1.015, p = 0.76 (n = 41); other seeds of the full model: 1.006, 1.000"
+H4b,E11: removing the overrun feature makes LIP worse when σ > 1,NOT supported,"ratio 0.997, p = 0.024 (n = 41); other seeds of the full model: 1.006, 1.000"
+H4c,"E10: with the same network and the same training time, CMA-ES beats PPO",supported,validation score 1.205 vs 1.296

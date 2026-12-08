@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "NeuroIndex: Learning Prediction-Robust Index Policies for Multicore CPU Scheduling"
+type: software
+authors:
+  - given-names: Muhammad Usman
+    family-names: Khan
+    email: usmankhan@ist.edu.pk
+    affiliation: "Department of Computing, Institute of Space Technology, Islamabad, Pakistan"
+  - given-names: Abd Ullah
+    family-names: Khan
+    email: abdullah@khu.ac.kr
+    affiliation: "Department of Electronics and Information Convergence Engineering, Kyung Hee University, South Korea"
+repository-code: "https://github.com/usman-academia/NeuroIndex"
+license: MIT
+keywords:
+  - CPU scheduling
+  - scheduling with predictions
+  - learning-augmented algorithms
+  - SRPT
+  - Gittins index
+  - evolution strategies
+  - sched_ext

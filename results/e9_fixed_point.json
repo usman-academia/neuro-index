@@ -1,0 +1,8 @@
+{
+ "kendall_tau": 0.9835779909500463,
+ "pairwise_order_agreement": 0.99155,
+ "e1_geo_ratio_LIPQ_over_LIP": 1.000096686093248,
+ "e1_max_ratio": 1.0009383632113031,
+ "e1_min_ratio": 0.999364142792317,
+ "e1_scenarios_significant": 2.0
+}
